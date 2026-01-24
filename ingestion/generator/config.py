@@ -1,6 +1,6 @@
 import random
 
-FRAUD_RATE = 0.04
+FRAUD_RATE = input("Fraud Rate")
 
 FRAUD_TYPES = {
     "HIGH_AMOUNT": 0.4,
